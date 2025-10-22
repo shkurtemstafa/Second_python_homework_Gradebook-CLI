@@ -1,0 +1,68 @@
+{
+  "students": {
+    "1": {
+      "id": 1,
+      "name": "Alice Johnson"
+    },
+    "2": {
+      "id": 2,
+      "name": "Bob Smith"
+    },
+    "3": {
+      "id": 3,
+      "name": "Charlie Brown"
+    },
+    "4": {
+      "id": 4,
+      "name": "Shkurte Mustafa"
+    }
+  },
+  "courses": {
+    "CS101": {
+      "code": "CS101",
+      "title": "Introduction to Computer Science"
+    },
+    "MATH101": {
+      "code": "MATH101",
+      "title": "Calculus I"
+    }
+  },
+  "enrollments": {
+    "1_CS101": {
+      "student_id": 1,
+      "course_code": "CS101",
+      "grades": [
+        85.0,
+        92.0,
+        88.0
+      ]
+    },
+    "1_MATH101": {
+      "student_id": 1,
+      "course_code": "MATH101",
+      "grades": [
+        78.0,
+        85.0,
+        82.0
+      ]
+    },
+    "2_CS101": {
+      "student_id": 2,
+      "course_code": "CS101",
+      "grades": [
+        92.0,
+        88.0,
+        95.0
+      ]
+    },
+    "3_MATH101": {
+      "student_id": 3,
+      "course_code": "MATH101",
+      "grades": [
+        88.0,
+        91.0,
+        87.0
+      ]
+    }
+  }
+}

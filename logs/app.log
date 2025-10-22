@@ -1,0 +1,635 @@
+2025-10-22 22:25:33 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:28:20 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:28:20 - gradebook.storage - INFO - Data file data/gradebook.json not found, starting with empty data
+2025-10-22 22:28:20 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:28:34 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:28:34 - gradebook.storage - INFO - Data file data/gradebook.json not found, starting with empty data
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added course: Course(CS101, 'Introduction to Computer Science')
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added course: Course(CS102, 'Programming Fundamentals')
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added course: Course(MATH101, 'Calculus I')
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added course: Course(PHYS101, 'Physics I')
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added course: Course(ENGL101, 'English Composition')
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added student: Student(1, 'Alice Johnson')
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added student: Student(2, 'Bob Smith')
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added student: Student(3, 'Charlie Brown')
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added student: Student(4, 'Diana Prince')
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added student: Student(5, 'Eve Wilson')
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Enrolled student 1 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Enrolled student 1 in course MATH101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Enrolled student 2 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Enrolled student 2 in course CS102
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Enrolled student 3 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Enrolled student 3 in course PHYS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Enrolled student 4 in course CS102
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Enrolled student 4 in course MATH101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Enrolled student 5 in course ENGL101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Enrolled student 5 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 85 for student 1 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 92 for student 1 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 88 for student 1 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 90 for student 1 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 78 for student 1 in course MATH101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 85 for student 1 in course MATH101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 82 for student 1 in course MATH101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 88 for student 1 in course MATH101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 92 for student 2 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 88 for student 2 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 95 for student 2 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 91 for student 2 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 87 for student 2 in course CS102
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 89 for student 2 in course CS102
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 93 for student 2 in course CS102
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 90 for student 2 in course CS102
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 75 for student 3 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 82 for student 3 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 79 for student 3 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 85 for student 3 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 88 for student 3 in course PHYS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 91 for student 3 in course PHYS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 87 for student 3 in course PHYS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 89 for student 3 in course PHYS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 95 for student 4 in course CS102
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 92 for student 4 in course CS102
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 98 for student 4 in course CS102
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 94 for student 4 in course CS102
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 89 for student 4 in course MATH101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 93 for student 4 in course MATH101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 91 for student 4 in course MATH101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 95 for student 4 in course MATH101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 82 for student 5 in course ENGL101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 85 for student 5 in course ENGL101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 88 for student 5 in course ENGL101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 86 for student 5 in course ENGL101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 90 for student 5 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 87 for student 5 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 92 for student 5 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:34 - gradebook.service - INFO - Added grade 89 for student 5 in course CS101
+2025-10-22 22:28:34 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:28:34 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:28:41 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:28:41 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:28:41 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:28:41 - root - INFO - User operation: list - type='students', sort='name'
+2025-10-22 22:28:50 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:28:50 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:28:50 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:29:08 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:29:08 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:29:08 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:29:08 - root - INFO - User operation: gpa - student_id=1, gpa=86.00
+2025-10-22 22:29:36 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:29:36 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:29:36 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:29:36 - root - INFO - User operation: list - type='courses', sort='title'
+2025-10-22 22:29:42 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:29:42 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:29:42 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:29:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:29:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:29:42 - gradebook.service - INFO - Added student: Student(6, 'Test Student')
+2025-10-22 22:30:43 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:30:43 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:30:43 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:30:43 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:30:43 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:30:43 - gradebook.service - INFO - Added student: Student(7, 'Test Student')
+2025-10-22 22:30:43 - root - INFO - User operation: add-student - name='Test Student', id=7
+2025-10-22 22:52:42 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added course: CS101: Introduction to Computer Science
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added course: CS102: Programming Fundamentals
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added course: MATH101: Calculus I
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added course: PHYS101: Physics I
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added course: ENGL101: English Composition
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added student: Alice Johnson (ID: 1)
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added student: Bob Smith (ID: 2)
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added student: Charlie Brown (ID: 3)
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added student: Diana Prince (ID: 4)
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added student: Eve Wilson (ID: 5)
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Enrolled student 1 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Enrolled student 1 in course MATH101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Enrolled student 2 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Enrolled student 2 in course CS102
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Enrolled student 3 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Enrolled student 3 in course PHYS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Enrolled student 4 in course CS102
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Enrolled student 4 in course MATH101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Enrolled student 5 in course ENGL101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Enrolled student 5 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 85 for student 1 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 92 for student 1 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 88 for student 1 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 90 for student 1 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 78 for student 1 in course MATH101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 85 for student 1 in course MATH101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 82 for student 1 in course MATH101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 88 for student 1 in course MATH101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 92 for student 2 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 88 for student 2 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 95 for student 2 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 91 for student 2 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 87 for student 2 in course CS102
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 89 for student 2 in course CS102
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 93 for student 2 in course CS102
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 90 for student 2 in course CS102
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 75 for student 3 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 82 for student 3 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 79 for student 3 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 85 for student 3 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 88 for student 3 in course PHYS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 91 for student 3 in course PHYS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 87 for student 3 in course PHYS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 89 for student 3 in course PHYS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 95 for student 4 in course CS102
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 92 for student 4 in course CS102
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 98 for student 4 in course CS102
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 94 for student 4 in course CS102
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 89 for student 4 in course MATH101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 93 for student 4 in course MATH101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 91 for student 4 in course MATH101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 95 for student 4 in course MATH101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 82 for student 5 in course ENGL101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 85 for student 5 in course ENGL101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 88 for student 5 in course ENGL101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 86 for student 5 in course ENGL101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 90 for student 5 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 87 for student 5 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 92 for student 5 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:52:42 - gradebook.service - INFO - Added grade 89 for student 5 in course CS101
+2025-10-22 22:52:42 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:52:42 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:51 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:55:51 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:51 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:51 - gradebook.service - INFO - Added course: CS101: Introduction to Computer Science
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:51 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:51 - gradebook.service - INFO - Added course: CS102: Programming Fundamentals
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:51 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:51 - gradebook.service - INFO - Added course: MATH101: Calculus I
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:51 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:51 - gradebook.service - INFO - Added course: PHYS101: Physics I
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:51 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:51 - gradebook.service - INFO - Added course: ENGL101: English Composition
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:51 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:51 - gradebook.service - INFO - Added student: Alice Johnson (ID: 1)
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:51 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:51 - gradebook.service - INFO - Added student: Bob Smith (ID: 2)
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:51 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:51 - gradebook.service - INFO - Added student: Charlie Brown (ID: 3)
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:51 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:51 - gradebook.service - INFO - Added student: Diana Prince (ID: 4)
+2025-10-22 22:55:51 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added student: Eve Wilson (ID: 5)
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Enrolled student 1 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Enrolled student 1 in course MATH101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Enrolled student 2 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Enrolled student 2 in course CS102
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Enrolled student 3 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Enrolled student 3 in course PHYS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Enrolled student 4 in course CS102
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Enrolled student 4 in course MATH101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Enrolled student 5 in course ENGL101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Enrolled student 5 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 85 for student 1 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 92 for student 1 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 88 for student 1 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 90 for student 1 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 78 for student 1 in course MATH101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 85 for student 1 in course MATH101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 82 for student 1 in course MATH101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 88 for student 1 in course MATH101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 92 for student 2 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 88 for student 2 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 95 for student 2 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 91 for student 2 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 87 for student 2 in course CS102
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 89 for student 2 in course CS102
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 93 for student 2 in course CS102
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 90 for student 2 in course CS102
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 75 for student 3 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 82 for student 3 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 79 for student 3 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 85 for student 3 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 88 for student 3 in course PHYS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 91 for student 3 in course PHYS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 87 for student 3 in course PHYS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 89 for student 3 in course PHYS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 95 for student 4 in course CS102
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 92 for student 4 in course CS102
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 98 for student 4 in course CS102
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 94 for student 4 in course CS102
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 89 for student 4 in course MATH101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 93 for student 4 in course MATH101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 91 for student 4 in course MATH101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 95 for student 4 in course MATH101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 82 for student 5 in course ENGL101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 85 for student 5 in course ENGL101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 88 for student 5 in course ENGL101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 86 for student 5 in course ENGL101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 90 for student 5 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 87 for student 5 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 92 for student 5 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:55:52 - gradebook.service - INFO - Added grade 89 for student 5 in course CS101
+2025-10-22 22:55:52 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:55:52 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:56:16 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:56:16 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:56:16 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:56:16 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:56:16 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:56:16 - gradebook.service - INFO - Added student: Shkurte Zhigolli (ID: 6)
+2025-10-22 22:56:16 - root - INFO - User operation: add-student - name='Shkurte Zhigolli', id=6
+2025-10-22 22:56:47 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:56:47 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:56:47 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:56:47 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:56:47 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:56:47 - gradebook.service - INFO - Added course: CS103: AI ENGINEER
+2025-10-22 22:56:47 - root - INFO - User operation: add-course - code='CS103', title='AI ENGINEER'
+2025-10-22 22:56:59 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:56:59 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:56:59 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:56:59 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:56:59 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:56:59 - gradebook.service - INFO - Enrolled student 6 in course CS103
+2025-10-22 22:56:59 - root - INFO - User operation: enroll - student_id=6, course='CS103'
+2025-10-22 22:57:09 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:57:09 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:57:09 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:57:09 - gradebook.storage - INFO - Successfully saved data to data/gradebook.json
+2025-10-22 22:57:09 - gradebook.service - INFO - Successfully saved all gradebook data
+2025-10-22 22:57:09 - gradebook.service - INFO - Added grade 91.0 for student 6 in course CS103
+2025-10-22 22:57:09 - root - INFO - User operation: add-grade - student_id=6, course='CS103', grade=91.0
+2025-10-22 22:57:20 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:57:20 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:57:20 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:57:20 - root - INFO - User operation: list - type='students', sort='name'
+2025-10-22 22:57:39 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:57:39 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:57:39 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:57:39 - root - INFO - User operation: list - type='courses', sort='code'
+2025-10-22 22:57:49 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:57:49 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:57:49 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:57:49 - root - INFO - User operation: list - type='enrollments', sort='student_id'
+2025-10-22 22:57:58 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:57:58 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:57:58 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:57:58 - root - INFO - User operation: avg - student_id=6, course='CS103', avg=91.00
+2025-10-22 22:58:08 - root - INFO - Gradebook application started - Log level: INFO
+2025-10-22 22:58:08 - gradebook.storage - INFO - Successfully loaded data from data/gradebook.json
+2025-10-22 22:58:08 - gradebook.service - INFO - Successfully loaded all gradebook data
+2025-10-22 22:58:08 - root - INFO - User operation: gpa - student_id=6, gpa=91.00
